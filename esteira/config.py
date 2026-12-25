@@ -21,7 +21,7 @@ def carregar_env() -> None:
 
 @dataclass(frozen=True)
 class Config:
-    modelo: str = field(default_factory=lambda: os.environ.get("ESTEIRA_MODELO") or "gemini-3.6-flash")
+    modelo: str = field(default_factory=lambda: os.environ.get("ESTEIRA_MODELO") or "gemini-3.5-flash-lite")
     url_sistemas: str = field(
         default_factory=lambda: os.environ.get("NIMBUS_SISTEMAS_URL") or "http://localhost:8100"
     )

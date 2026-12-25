@@ -271,7 +271,7 @@ def _falhas(saidas: Any) -> list[dict[str, str]]:
 
 def _pergunta_endereco(pessoa: str, email: str, dono: str | None) -> str:
     """O endereço já é de alguém: seguir daria os acessos novos à conta dessa pessoa."""
-    ocupante = f"é de {dono}" if dono else "já tem acessos nos sistemas"
+    ocupante = f"já é de {dono}" if dono else "já tem acessos nos sistemas"
     return (
         f"O endereço {email}, que seria de {pessoa}, {ocupante}. Se é outra pessoa,"
         " com que nome e sobrenome ela deve ser cadastrada?"
