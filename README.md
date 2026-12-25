@@ -189,7 +189,7 @@ cp .env.example .env
 | `GOOGLE_API_KEY` | sim | Chave do Gemini. |
 | `ESTEIRA_MODELO` | não | Modelo do agente, da família Gemini 3 ou mais novo. Sem valor, usa `gemini-3.5-flash-lite`. |
 
-O modelo padrão foi escolhido por medição, com quatro pedidos de redações variadas. O `gemini-3.5-flash-lite` e o `gemini-3.6-flash` extraíram os mesmos campos; o primeiro levou até 1,6 s por chamada e o segundo, de 5 s a 55 s. O modelo menor basta porque só copia trechos, e o código confere cada um. Como a cota gratuita é por modelo, o `gemini-3.6-flash` serve de reserva.
+O modelo padrão foi escolhido por medição, com quatro pedidos de redações variadas. O `gemini-3.5-flash-lite` e o `gemini-3.6-flash` extraíram os mesmos campos; o primeiro levou até 1,6 s por chamada. O segundo, somando as chamadas do roteiro do avaliador, variou de 5 s a 55 s. O modelo menor basta porque só copia trechos, e o código confere cada um. Como a cota gratuita é por modelo, o `gemini-3.6-flash` serve de reserva.
 
 ### Subir
 
